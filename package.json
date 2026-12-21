@@ -1,0 +1,29 @@
+{
+  "name": "grand-theft-jolly",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/capespeakerdisk92-dot/grand-theft-jolly.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/capespeakerdisk92-dot/grand-theft-jolly/issues"
+  },
+  "homepage": "https://github.com/capespeakerdisk92-dot/grand-theft-jolly#readme",
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}

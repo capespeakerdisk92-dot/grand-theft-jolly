@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRAND THEFT JOLLY</title>
+</head>
+<body>
+
+    
+<!-- MAIN MENU -->
+<div id="main-menu">
+    <div id="menu-content">
+        <h1>GRAND THEFT JOLLY</h1>
+        <p class="menu-subtitle">A CHRISTMAS CRIME SAGA</p>
+
+        <button id="chapter-select-button">CHAPTER SELECT</button>
+        <button id="prologue-button">PROLOGUE</button>
+
+        <div class="menu-footer">
+            VOSTAKET STUDIOS PRESENTS
+        </div>
+    </div>
+</div>
+
+<!-- CHAPTER SELECT -->
+<div id="chapter-select">
+    <div id="chapter-content">
+        <h1>CHAPTER SELECT</h1>
+
+        <button id="chapter-1-button">
+            CHAPTER 1: KEVIN'S STORY
+        </button>
+        <button id="chapter-2-button">
+    CHAPTER 2: SCOTT CALVIN'S STORY
+</button>
+
+        <button id="back-button">BACK</button>
+    </div>
+</div>
+
+<!-- SQUINNARD 2D PROLOGUE -->
+<div id="prologue-game">
+    <canvas id="prologue-canvas" width="960" height="540"></canvas>
+
+    <div id="prologue-hud">
+        <div id="prologue-mission">MISSION -5: THE SQUINNARDENING</div>
+        <div id="prologue-dialogue"></div>
+    </div>
+</div>
+
+
+    <!-- LOADING SCREEN -->
+    <div id="loading-screen">
+        <img id="loading-image" src="" alt="Christmas loading scene">
+
+        <div id="loading-info">
+            <h1 id="loading-title">GRAND THEFT JOLLY</h1>
+            <p id="loading-caption">Loading man...</p>
+        </div>
+
+        <div id="loading-footer">JIMMY BEAN AND 917 BARBARIANS</div>
+    </div>
+<!-- INTRO CUTSCENE -->
+<div id="cutscene-screen">
+    <div id="cutscene-text">
+        <h1 id="cutscene-title">GRAND THEFT JOLLY</h1>
+        <p id="cutscene-caption"></p>
+    </div>
+
+    <button id="skip-cutscene">SKIP »</button>
+</div>
+    <!-- GAME -->
+    <div id="game">
+        <div id="loading">GRAND THEFT JOLLY</div>
+    </div>
+
+    <div id="interaction-prompt"></div>
+
+    <div id="inventory">
+        <div class="inventory-title">KEVIN'S INVENTORY</div>
+        <div id="inventory-items">EMPTY</div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
