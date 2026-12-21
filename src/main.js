@@ -644,8 +644,8 @@ nearEmployee =
     !employeeSpokenTo &&
     Math.hypot(
         player.position.x - 700,
-        player.position.z - 697
-    ) < 5;
+        player.position.z - 692
+    ) < 22;
 // Radio pickup detection
 if (insideHouse && !hasRadio) {
     const radioDistance = Math.hypot(
